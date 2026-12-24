@@ -20,6 +20,8 @@ icon: lucide/scroll-text
     it failed to converge, most notably with dark blues in Luv/LCH~uv~. Such cases are now detected and solved directly.
 -   **FIX**: `algebra.arange()` with floats no longer drops the last value in cases such as `arange(0.0, 10.0, 3.0)`
     or `arange(2.5)`. A step of zero, a NaN argument, or an infinite `start` or `stop` now raises an error.
+-   **FIX**: `color-dodge` and `color-burn` blend modes no longer return extremely large values when a channel is out of
+    range, which could occur even with in-gamut colors due to floating point noise from conversions.
 
 ## 8.18
 
