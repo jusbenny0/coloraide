@@ -12,6 +12,8 @@ icon: lucide/scroll-text
 -   **FIX**: Rec. 2100 HLG system gamma should be calculated with `log10`, not the natural log. This only affects custom
     environments with a peak luminance other than 1000 and a non-zero black luminance.
 -   **FIX**: Fix swapped defaults in Rec. 2100 HLG black level lift function.
+-   **FIX**: `color-dodge` and `color-burn` blend modes no longer return extremely large values when a channel is out of
+    range, which could occur even with in-gamut colors due to floating point noise from conversions.
 
 ## 8.18
 
